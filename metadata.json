@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GlobeTrotter - Intelligent Travel Planner",
+  "description": "A high-end travel planning application featuring multi-city itineraries, budget breakdowns, AI-powered recommendations, and collaborative tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
